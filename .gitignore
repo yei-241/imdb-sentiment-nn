@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+data/*.csv
+model/model.pt
+model/vectorizer.pkl
+model/config.json
+model/metrics.json
+
